@@ -5,7 +5,7 @@ import React, { useState } from "react";
 import { motion } from "framer-motion";
 import Image from "next/image";
 import { signIn } from "next-auth/react"; // ✅ Import this
-import { useRouter } from "next/navigation";
+import { useRouter } from "next/navigation":
 
 export default function Login() {
   const router = useRouter();
